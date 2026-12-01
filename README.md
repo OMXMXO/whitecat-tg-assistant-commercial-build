@@ -6,23 +6,23 @@
     </picture>
   </a>
 
-  <h1>WhiteCat 7.0 · 白猫 TG 自动获客助手</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.0</h1>
 
   <p>
-    <strong>通往全球客户的快捷总台 · 直奔成交，少走弯路</strong><br>
-    <sub>批量私信破冰 · 多群轮换群发 · 同行采客强拉 · 24H 盯群抓单 · 三栏与话题群多席位客服 · 猫管家 &amp; 65 项 MCP</sub>
+    <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 65 项 MCP 协议总台</strong><br>
+    <sub>大会员动态表情 (<code>wce1_</code>) · 核对清单 · 即时预览文章 · 消息底部超链接栏 · 智能养号 &amp; 进群验证求解 · @SpamBot 自动申诉 · 7×24 监听 &amp; 频道无痕克隆</sub>
   </p>
 
   <p>
-    <a href="https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/latest">
+    <a href="https://tg.web3baimao.com/#download">
       <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.0_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-65_Tools-12141A?style=for-the-badge&labelColor=D93829">
     </a>
     <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows_%7C_macOS_%7C_Linux-12141A?style=for-the-badge">
-    <a href="https://tg.web3baimao.com/#pricing">
-      <img alt="Trial" src="https://img.shields.io/badge/Free_Trial-24h_Included-10B981?style=for-the-badge">
+    <a href="https://tg.web3baimao.com/#download">
+      <img alt="VIP Trial" src="https://img.shields.io/badge/Free_Trial-3h_VIP_Card-10B981?style=for-the-badge">
     </a>
     <a href="https://baimao.gitbook.io/baimao-docs/">
       <img alt="GitBook Docs" src="https://img.shields.io/badge/GitBook-使用手册-12141A?style=for-the-badge&logo=gitbook&logoColor=white">
@@ -31,19 +31,41 @@
 
   <p>
     <a href="https://tg.web3baimao.com"><strong>🌐 官方网站</strong></a> ·
-    <a href="https://faka.web3baimao.com/?product=telegram-huoke"><strong>💳 自助发卡商城</strong></a> ·
+    <a href="https://tg.web3baimao.com/#download"><strong>⚡ 官网高速下载</strong></a> ·
     <a href="https://baimao.gitbook.io/baimao-docs/"><strong>📖 官方文档</strong></a> ·
-    <a href="https://t.me/oxbaimaobot"><strong>🤖 授权 Bot @oxbaimaobot</strong></a> ·
-    <a href="https://t.me/oxbaimao"><strong>💬 人工客服 @oxbaimao</strong></a> ·
-    <a href="README_EN.md"><strong>English</strong></a>
+    <a href="https://t.me/oxbaimaobot"><strong>🤖 自助购卡 &amp; 安装包收藏 @oxbaimaobot</strong></a> ·
+    <a href="https://t.me/oxbaimao"><strong>💬 客服 @oxbaimao</strong></a> ·
+    <a href="https://t.me/wchjbot"><strong>📡 云端监听 @wchjbot</strong></a>
   </p>
 </div>
 
 ---
 
-> **WhiteCat** 是运行在你自己电脑上的 Telegram 企业级获客与多席位接单桌面：把**账号矩阵、批量私信破冰、多群轮换群发、采客强拉、盯群抓询盘、剧本炒群与手机电脑同步客服**装进同一套顺手工作台。所有账号凭证与客户数据全部留在本地，点开自动连网，新设备自带 **24 小时免费试用**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.0** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **65 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat** is a local desktop Telegram growth and multi-seat inbox suite running on your own machine: account matrix, ice-breaking mass DM, rotating group broadcast, member scraping & force invite, 24/7 keyword lead radar, AI group warming, and an MCP-connected AI assistant (**Cat Butler**). All credentials and customer data stay strictly local.
+> **WhiteCat TG Assistant v7.0.0** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **65 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+
+---
+
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.0)
+
+> 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
+>
+> **官网直链实时同步最新安全加固构建（当前校验版本：`20261201a`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
+
+| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261201a`) |
+| :--- | :--- | :--- | :--- |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.0-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Setup.exe) | `0dcdb593df0a825c7fb2a078ee124b56ef9da60fbd83e2fb085a67e7b2b0cadd` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.0-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Windows-x64-Portable.zip) | `7639e95bd5cd35ab7c3a95008cfa7df5bb5fb7bdc63aced533f55e904d25cfe9` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.0-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-macOS-arm64.dmg) | `5a9db65beb4bb85503c0bd0d4a74cb18bf183c3e04cd44c6d27a926faa8f1a98` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.0-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-macOS-x64.dmg) | `9b873b6777514a7f9c9f67c8f2e67069db8ba4fd749b6d3d8ca52f61a525ff18` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.0-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Linux-x64-Portable.tar.gz) | `9e219fb24f8d510c96843363c097b74caa6dbe3f2fed2852bc24fc01bcda0691` |
+
+- **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
+- **首次运行放行（安装包未做代码签名）**：
+  - **Windows**：若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」。
+  - **macOS**：若系统拦截提示无法验证开发者，前往「系统设置 → 隐私与安全性 → 仍要打开」。
+- **零门槛试用**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，先体验后开通。
 
 ---
 
@@ -51,31 +73,25 @@
 
 https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 
-| 开箱自动连网 | 私信 · 群发 · 强拉全齐 | 真实送达回读核验 | 受限账号自动申诉 |
+| 双核原生性能 | 富媒体大会员表达 | 真实送达回读核验 | 智能养号与自动救号 |
 | :--- | :--- | :--- | :--- |
-| 不用手动折腾端口与插件，Windows / macOS 打开即可连网干活 | 文字 / 相册 / 语音条 / 圆形视频 / 动态破冰 / 自动过验证一站配齐 | 每条消息与每次拉群均回读核实结果，读不到如实报错，不造假数 | 一键踢除旧设备防找回；遇到受限自动向 `@SpamBot` 多轮申诉救号 |
+| Tauri v2 + Go 原生双核架构，Windows / macOS / Linux 全平台低占高并发 | 大会员动态表情 (`wce1_`) / 核对清单 / 即时预览文章 / 消息底部超链接栏全支持 | 发送、拉群与状态检测一律真实回读核实，读不到如实报错，绝不造假数 | 分阶段智能养号、入群验证自动求解、受限账号 `@SpamBot` 自动多轮申诉 |
 
 ---
 
-## 下载 / Download (v7.0.0)
+## 🚀 7.0 核心能力与亮点 / Core Capabilities
 
-| 平台 Platform | 类型 Type | GitHub Release | 官网高速镜像 Mirror |
-| :-- | :-- | :-- | :-- |
-| Windows x64 | 安装版 Installer | [下载 Download](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v7.0.0/WhiteCat-TG-Assistant-7.0.0-Setup.exe) | [下载 Download](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Setup.exe?v=20261129f) |
-| Windows x64 | 便携版 Portable | [下载 Download](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v7.0.0/WhiteCat-TG-Assistant-7.0.0-Windows-x64-Portable.zip) | [下载 Download](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Windows-x64-Portable.zip?v=20261129f) |
-| macOS Apple Silicon | dmg | [下载 Download](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v7.0.0/WhiteCat-TG-Assistant-7.0.0-macOS-arm64.dmg) | [下载 Download](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-macOS-arm64.dmg?v=20261129f) |
-| macOS Intel | dmg | [下载 Download](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v7.0.0/WhiteCat-TG-Assistant-7.0.0-macOS-x64.dmg) | [下载 Download](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-macOS-x64.dmg?v=20261129f) |
-| Linux x86_64 | tar.gz | [下载 Download](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v7.0.0/WhiteCat-TG-Assistant-7.0.0-Linux-x64-Portable.tar.gz) | [下载 Download](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Linux-x64-Portable.tar.gz?v=20261129f) |
+- **Tauri v2 + Go 原生高并发双核引擎**：告别笨重运行时，原生桌面壳搭配 Go 高并发 MTProto 引擎，完整支持 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台顺畅运行。
+- **65 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
+- **大会员级富媒体与高转化排版**：原生支持 **大会员动态表情 (`wce1_`)**、**核对清单（Checklist）**、**即时预览文章（Instant View）** 与 **消息底部超链接栏**，配合语音条、圆形视频、多图相册与动态点赞破冰，显著提升触达打开率。
+- **智能养号与进群验证求解**：支持分阶段拟人化智能养号与独立代理隔离；批量加群遇到算术、按钮、人机问答等**进群验证**可自动识别求解过关。
+- **`@SpamBot` 自动申诉与账号护航**：针对冻结或双向受限账号，内置自动化多轮申诉与中断恢复流程，一键踢除旧设备改密防找回，账号健康状态真实核实。
+- **7×24 关键词监听与频道无痕克隆**：全天候多群盯盘毫秒级捕获精准询盘（并可搭配云端监听 `@wchjbot`）；支持目标频道内容自动去标识、改署名、替链接无痕克隆搬运。
+- **3 小时全功能 VIP 体验卡**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，实测满血 7.0 全部核心模块。
 
-两处是同一批文件，SHA-256 相同，校验值见 [Release 的 `SHA256SUMS`](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/tag/v7.0.0)。
-Both columns serve the identical files; checksums are in `SHA256SUMS` on the release page.
-
-**首次运行（安装包未做代码签名） First run (not code-signed)**
-
-- Windows：提示「已保护你的电脑」→「更多信息」→「仍要运行」。 SmartScreen: More info → Run anyway.
-- macOS：「系统设置 → 隐私与安全性」→「仍要打开」。 System Settings → Privacy & Security → Open Anyway.
-
-新机器首次使用带免费试用；正式卡密请到商城或联系客服。 A free trial is included on first use; license keys are sold in the store.
+| 01 · 主动触达与富媒体表达 | 02 · 找群采客与 7×24 监听 | 03 · 群频道运营与无痕克隆 | 04 · 账号护航、养号与 MCP |
+| :--- | :--- | :--- | :--- |
+| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 65 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
 
 ---
 
@@ -96,21 +112,21 @@ Both columns serve the identical files; checksums are in `SHA256SUMS` on the rel
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://tg.web3baimao.com/assets/showcase/03_dark_dashboard.png" alt="老板今日总览" /><br>
+      <img src="https://tg.web3baimao.com/assets/showcase/03_dark_dashboard.png" alt="今日总览驾驶舱" /><br>
       <sub><b>今日总览驾驶舱</b> — 就绪账号、真实送达率、待接待客户一屏掌握</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://tg.web3baimao.com/assets/showcase/04_dark_broadcast_preview.png" alt="批量加群与多群轮发" /><br>
+      <img src="https://tg.web3baimao.com/assets/showcase/04_dark_broadcast_preview.png" alt="批量破冰与多群轮发" /><br>
       <sub><b>批量破冰与多群轮发</b> — 右侧 1:1 实时预览买家手机真实排版</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://tg.web3baimao.com/assets/showcase/05_dark_monitor_radar.png" alt="盯群监控与截流" /><br>
-      <sub><b>24H 盯群抓询盘</b> — 毫秒捕获求购关键词原话并防同行广告干扰</sub>
+      <img src="https://tg.web3baimao.com/assets/showcase/05_dark_monitor_radar.png" alt="7×24 关键词监听雷达" /><br>
+      <sub><b>7×24 关键词监听雷达</b> — 毫秒捕获求购关键词原话并防同行广告干扰</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://tg.web3baimao.com/assets/showcase/06_dark_im_desk.png" alt="三栏聚合客服接待台" /><br>
+      <img src="https://tg.web3baimao.com/assets/showcase/06_dark_im_desk.png" alt="三栏多席位客服台" /><br>
       <sub><b>三栏多席位客服台</b> — 统一收件、客户备注、常用话术与手机话题群同步</sub>
     </td>
   </tr>
@@ -134,29 +150,15 @@ Both columns serve the identical files; checksums are in `SHA256SUMS` on the rel
 
 ---
 
-## ⚡ 7.0 核心亮点 & 25 大实战武器库 / Highlights
+## 💼 官方渠道与联系支持 / Official Links & Contact
 
-- **猫管家 Cat Butler**：用自然语言调用软件里的工具；四档权限：**逐条审批 / 敏感询问 / 智能托管 / 全自动 Turbo**。Four permission tiers from per-action approval to full auto.
-- **手机端遥控 Phone control**：用你自己的 Telegram Bot 在手机上对话、审批动作；支持把全网获客来信同步进同一个 **Telegram 话题客服群**，外出随时原号秒回。
-- **账号登录与导入 Login & import**：手机验证码、API 接码链接、`session` / `tdata` / 压缩包直接拖入主界面；支持买号一键踢除旧设备防找回，默认使用桌面客户端指纹。
-- **真实核验 Verified results**：发送、拉人、置顶反应等动作一律回读核实；读不到数据时如实报错，绝不返回示例数据。
-- **65 项标准 MCP 协议**：原生支持 Claude、Cursor、Antigravity、Muse 等 AI Agent 接入；所有写操作默认 `dry_run` 先预览。
+新设备首次启动可**点击领取 3 小时全功能 VIP 体验卡**，正式授权与售后支持请认准唯一官方渠道：
 
-| 01 · 主动触达与拉人 | 02 · 找群采客与截流 | 03 · 群频道运营与造势 | 04 · 账号护航与多端接单 |
-| :--- | :--- | :--- | :--- |
-| · 批量多号轮换发私信<br>· 批量加群与多群轮换群发<br>· 批量强拉精准活人进群<br>· 动态浏览点赞破冰 + 圆形视频<br>· 语音条 / 多图相册 / 频道抢评 | · 关键词全网搜公开群与频道<br>· 同行群近期活跃买家提取<br>· 自动筛除僵尸死号与群管理<br>· 24 小时盯群关键词秒抓询盘<br>· 入群算术 / 按钮验证自动过关 | · 多账号剧本互动炒群暖场<br>· 频道内容自动改署名/链接搬运<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 整包拖入登录与格式互转<br>· 买号踢旧设备改密防找回<br>· 受限号 `@SpamBot` 自动多轮申诉<br>· 分阶段自动养号 + 独立网络隔离<br>· 电脑三栏客服台 + 手机话题客服群 |
-
----
-
-## 💼 授权与支持 / Pricing & Contact
-
-新设备打开即送 **24 小时免费体验**，支持网页自助发卡、软件内扫码或官方机器人随时开通：
-
-- 🌐 **官方网站**：[https://tg.web3baimao.com](https://tg.web3baimao.com)
-- 💳 **网页自助发卡商城**：[https://faka.web3baimao.com/?product=telegram-huoke](https://faka.web3baimao.com/?product=telegram-huoke)
-- 🤖 **官方购卡 / 授权机器人**：[@oxbaimaobot](https://t.me/oxbaimaobot)
-- 💬 **人工客服 / 渠道 OEM 贴牌**：[@oxbaimao](https://t.me/oxbaimao)
-- 📖 **GitBook 实战文档**：[https://baimao.gitbook.io/baimao-docs/](https://baimao.gitbook.io/baimao-docs/)
+- 🌐 **官方网站**：[https://tg.web3baimao.com](https://tg.web3baimao.com)（[高速下载页](https://tg.web3baimao.com/#download)）
+- 📖 **官方文档**：[https://baimao.gitbook.io/baimao-docs/](https://baimao.gitbook.io/baimao-docs/)
+- 🤖 **自助购卡与安装包收藏**：[@oxbaimaobot](https://t.me/oxbaimaobot)
+- 💬 **官方人工客服**：[@oxbaimao](https://t.me/oxbaimao)
+- 📡 **云端监听机器人**：[@wchjbot](https://t.me/wchjbot)
 
 ---
 
@@ -175,7 +177,7 @@ Both columns serve the identical files; checksums are in `SHA256SUMS` on the rel
 ## 热门搜索关联词 / Search Tags
 
 > **核心业务词**：
-> `Telegram 获客助手` · `Telegram 营销系统` · `Telegram 关键词监控` · `TG 采集群成员` · `Telegram 群发软件` · `TG 私信群发` · `Telegram AI 炒群` · `Telegram 自动拉群` · `TG 批量加群` · `Telegram 养号防封` · `Telegram 搬运频道` · `Telegram 克隆频道` · `TG 查定时消息` · `Telegram 验证码自动破解` · `Telegram 机器人探查` · `TG 申诉解封` · `Telegram 导出聊天记录` · `Telegram 媒体文件下载` · `Telegram 营销机器人` · `TG 全域获客神器` · `Telegram 圆形视频群发` · `Telegram 动态点赞破冰` · `Telegram 话题群客服` · `电报引流软件` · `电报获客工具` · `电报群发协议` · `电报僵尸号过滤` · `电报多账号管理`
+> `Telegram 获客助手` · `Telegram 营销系统` · `Telegram 关键词监控` · `TG 采集群成员` · `Telegram 群发软件` · `TG 私信群发` · `Telegram AI 炒群` · `Telegram 自动拉群` · `TG 批量加群` · `Telegram 养号防封` · `Telegram 搬运频道` · `Telegram 克隆频道` · `TG 查定时消息` · `Telegram 验证码自动破解` · `Telegram 机器人探查` · `TG 申诉解封` · `Telegram 导出聊天记录` · `Telegram 媒体文件下载` · `Telegram 营销机器人` · `TG 全域获客神器` · `Telegram 圆形视频群发` · `Telegram 动态点赞破冰` · `Telegram 话题群客服` · `Telegram 大会员动态表情` · `电报引流软件` · `电报获客工具` · `电报群发协议` · `电报僵尸号过滤` · `电报多账号管理`
 >
 > **Global & Overseas Traffic Keywords**：
 > `Telegram Marketing Tool` · `Telegram Scraper` · `Telegram Mass DM` · `Telegram Auto Sender` · `Telegram Lead Generation` · `Telegram Member Scraper` · `Telegram Channel Clone` · `Telegram Captcha Solver` · `Telegram Group Scraper` · `Telegram Marketing Software` · `Telegram Multi Account Manager` · `Telegram Growth Tool` · `Telegram Anti Ban` · `Telegram Bot Automation` · `Telegram MTProto Client` · `TG Marketing Bot` · `TG User Scraper` · `Telegram Bulk Messenger` · `Telegram Outreach Tool`
